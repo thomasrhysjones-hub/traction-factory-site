@@ -25,6 +25,8 @@ Make a decision based on the best information available. Establish how success w
 
 Failing fast isn't about being reckless. It's about recognising that the cost of a reversible mistake is often considerably lower than the cost of prolonged indecision.
 
+Having worked for Scandinavian companies for almost a decade, this is possibly the most important thing I've learned in my career.
+
 There's no shame in changing your mind. There's considerably less merit in refusing to make it up.
 
 ## Stop Hiring Expertise Just to Ignore It
